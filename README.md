@@ -1,8 +1,8 @@
-# diffusiongemma-speed-quality
+# DiffusionGemma speed and quality
 
-Experiment arms in this repo. Each folder has its own README, code, raw results, chart and verdict.
+Independent studies comparing DiffusionGemma with autoregressive Gemma 4.
 
-- [`027-diffusiongemma-speed`](027-diffusiongemma-speed/) #027 DiffusionGemma vs autoregressive Gemma 4: decode speed on one Colab L4
-- [`027r-diffusiongemma-fair-quality`](027r-diffusiongemma-fair-quality/) 027r: Fair DiffusionGemma quality comparison — **STILL INCONCLUSIVE**
-- [`027r3-diffusiongemma-quality`](027r3-diffusiongemma-quality/) Experiment 027 round 3: paired GSM8K quality — **PROVEN**
-- [`027r5-diffusiongemma-a100`](027r5-diffusiongemma-a100/) Experiment 027 Round 5 — preregistration — **PROVEN**
+- [Decode speed on a Colab L4](diffusiongemma-speed/)
+- [Fair quality comparison with matched prompts](diffusiongemma-fair-quality/)
+- [Paired GSM8K quality with equivalence testing](diffusiongemma-quality/)
+- [Paired GSM8K quality on an A100](diffusiongemma-a100/)
